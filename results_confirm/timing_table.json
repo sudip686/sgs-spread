@@ -1,0 +1,62 @@
+[
+ {
+  "layout": "bc_36761_Cu",
+  "n_train": 5432,
+  "n_targets": 1175,
+  "n_composites_timed": 30,
+  "sgs_100_s": 0.9206333000329323,
+  "sgs_800_s": 1.034084899991285,
+  "n_composites_available": {
+   "3": 389,
+   "5": 232,
+   "10": 114
+  },
+  "sgs_100_with_conditional_s": 0.9196256999857724,
+  "rb_step_s": 0.15342640003655106,
+  "kriging_spread_s": 0.44451040000421926,
+  "joint_400_per_composite_s": 0.0011737266671843828,
+  "joint_2000_per_composite_s": 0.0020003466653482366,
+  "rb_overhead_pct": 16.66531071937793,
+  "storing_moments_pct": -0.10944640467859426
+ },
+ {
+  "layout": "sarig_Oxiana_EL3056_Au",
+  "n_train": 12818,
+  "n_targets": 3524,
+  "n_composites_timed": 30,
+  "sgs_100_s": 2.9721300999517553,
+  "sgs_800_s": 3.5645624000462703,
+  "n_composites_available": {
+   "3": 1167,
+   "5": 698,
+   "10": 344
+  },
+  "sgs_100_with_conditional_s": 3.0337096999865025,
+  "rb_step_s": 0.684627200011164,
+  "kriging_spread_s": 1.4872520999633707,
+  "joint_400_per_composite_s": 0.002077946668335547,
+  "joint_2000_per_composite_s": 0.0030288933330060294,
+  "rb_overhead_pct": 23.034900121709917,
+  "storing_moments_pct": 2.0719012278684183
+ },
+ {
+  "layout": "sarig_OZ_EL4283_Cu",
+  "n_train": 18461,
+  "n_targets": 5944,
+  "n_composites_timed": 30,
+  "sgs_100_s": 4.718519199988805,
+  "sgs_800_s": 6.045994899992365,
+  "n_composites_available": {
+   "3": 1972,
+   "5": 1178,
+   "10": 584
+  },
+  "sgs_100_with_conditional_s": 4.98487699998077,
+  "rb_step_s": 1.2106539999949746,
+  "kriging_spread_s": 2.0506267999880947,
+  "joint_400_per_composite_s": 0.002668999998907869,
+  "joint_2000_per_composite_s": 0.0041091766654668994,
+  "rb_overhead_pct": 25.65749864910684,
+  "storing_moments_pct": 5.644944710463343
+ }
+]

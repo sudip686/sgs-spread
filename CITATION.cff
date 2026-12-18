@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sgs-spread: check and improve the reproducibility of spread maps from sequential Gaussian simulation (code, tests and result files)"
+version: 1.0.0
+type: software
+authors:
+  - family-names: Chanda
+    given-names: Sudipta
+    orcid: "https://orcid.org/0009-0001-5030-7524"
+    affiliation: "Sakariya Mines and Minerals Private Limited"
+license: MIT
+keywords: [geostatistics, software, reproducibility, sequential Gaussian simulation, Rao-Blackwellisation, kriging, Monte Carlo error, uncertainty maps, ensemble size]
+
+doi: "10.5281/zenodo.25366778"

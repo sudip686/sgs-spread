@@ -1,0 +1,27 @@
+{
+  "title": "sgs-spread: check and improve the reproducibility of spread maps from sequential Gaussian simulation (code, tests and result files)",
+  "upload_type": "software",
+  "description": "Installable Python tool (sgs-spread) that checks how reproducible the summary maps of a sequential Gaussian simulation are and computes Rao-Blackwellised summaries; also contains the simulator, Rao-Blackwellised estimators, tests, dated study protocol, analysis scripts and per-dataset summary-statistic files for a study of the reproducibility and accuracy of spread maps from sequential Gaussian simulation ensembles (39 drillhole datasets, synthetic known-truth fields). Contains no raw drillhole data; see README.md for data sources.",
+  "creators": [
+    {
+      "name": "Chanda, Sudipta",
+      "affiliation": "Sakariya Mines and Minerals Private Limited",
+      "orcid": "0009-0001-5030-7524"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "geostatistics",
+    "software",
+    "reproducibility",
+    "sequential Gaussian simulation",
+    "Rao-Blackwellisation",
+    "kriging",
+    "Monte Carlo error",
+    "uncertainty maps",
+    "ensemble size"
+  ],
+  "access_right": "open",
+  "language": "eng"
+}
